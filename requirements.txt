@@ -1,0 +1,5 @@
+fastmcp
+fastapi
+uvicorn
+rhino3dm
+compute_rhino3d
