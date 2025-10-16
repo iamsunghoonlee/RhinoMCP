@@ -1,5 +1,20 @@
-fastmcp
-fastapi
-uvicorn
-rhino3dm
-compute_rhino3d
+# === Core MCP Framework ===
+fastmcp>=0.3.0      # or the latest compatible version for your Python (>=3.10,<3.12)
+
+# === Inside-Rhino tool server ===
+fastapi>=0.111.0
+uvicorn>=0.29.0
+
+# === HTTP client (used by host and CLI) ===
+requests>=2.31.0
+
+# === Schema & validation ===
+pydantic>=2.7.0
+typing-extensions>=4.12.0
+
+# === Rhino interoperability (only for headless / testing mode) ===
+rhinoinside>=0.7.0  
+
+# === Optional: LLM interfaces ===
+openai>=1.33.0      # if using OpenAI-like planners
+ollama>=0.1.8       # if using local Ollama models

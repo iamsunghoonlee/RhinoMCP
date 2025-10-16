@@ -1,7 +1,7 @@
 # tools/loft_tools.py
 from fastapi import FastAPI
 from pydantic import BaseModel
-import Rhino, scriptcontext as sc
+import Rhino
 
 class LoftArgs(BaseModel):
     width: float
